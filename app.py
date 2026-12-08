@@ -586,5 +586,193 @@ st.markdown(
     unsafe_allow_html=True
 )
 
+# =========================================================
+# 14. FINAL UI VISIBILITY FIX
+# Paste this entire section at the VERY END of app.py
+# =========================================================
+
+st.markdown("""
+<style>
+
+/* MAIN APPLICATION */
+.stApp,
+[data-testid="stAppViewContainer"] {
+    background-color: #10131c !important;
+    color: #f4f5fa !important;
+}
+
+/* ALL MAIN TEXT */
+.stApp p,
+.stApp span,
+.stApp label,
+.stApp li,
+.stApp strong,
+.stApp small,
+.stApp div {
+    color: inherit;
+}
+
+/* HEADINGS */
+.stApp h1,
+.stApp h2,
+.stApp h3,
+.stApp h4,
+.stApp h5 {
+    color: #ffffff !important;
+    font-weight: 700 !important;
+}
+
+/* NORMAL TEXT */
+.stMarkdown p,
+.stMarkdown li,
+.stMarkdown strong {
+    color: #e5e7eb !important;
+}
+
+/* SIDEBAR */
+section[data-testid="stSidebar"] {
+    background-color: #171b28 !important;
+}
+
+section[data-testid="stSidebar"] * {
+    color: #f4f5fa !important;
+}
+
+/* SIDEBAR INPUTS */
+section[data-testid="stSidebar"] input {
+    color: #171b28 !important;
+    background-color: #ffffff !important;
+}
+
+/* METRICS */
+[data-testid="stMetric"] {
+    background-color: #1b2030 !important;
+    padding: 15px !important;
+    border: 1px solid #30394d !important;
+    border-radius: 12px !important;
+}
+
+[data-testid="stMetricLabel"] {
+    color: #c4cce0 !important;
+}
+
+[data-testid="stMetricValue"] {
+    color: #ffffff !important;
+}
+
+/* TABS */
+.stTabs [data-baseweb="tab-list"] {
+    background-color: #171b28 !important;
+}
+
+.stTabs [data-baseweb="tab"] {
+    color: #e5e7eb !important;
+}
+
+.stTabs [aria-selected="true"] {
+    color: #a78bfa !important;
+}
+
+/* BUTTONS */
+.stButton button {
+    background-color: #252c40 !important;
+    color: #ffffff !important;
+    border: 1px solid #46516b !important;
+    border-radius: 9px !important;
+}
+
+.stButton button:hover {
+    background-color: #37304f !important;
+    color: #c4b5fd !important;
+    border-color: #a78bfa !important;
+}
+
+/* TEXT INPUTS */
+.stTextInput input,
+.stTextArea textarea,
+.stSelectbox div[data-baseweb="select"] {
+    background-color: #ffffff !important;
+    color: #171b28 !important;
+    border-radius: 8px !important;
+}
+
+/* PLACEHOLDERS */
+input::placeholder,
+textarea::placeholder {
+    color: #777777 !important;
+}
+
+/* CHAT */
+[data-testid="stChatMessage"] {
+    background-color: #1b2030 !important;
+    border: 1px solid #39435b !important;
+    border-radius: 12px !important;
+}
+
+[data-testid="stChatMessage"] p {
+    color: #ffffff !important;
+}
+
+/* CHAT INPUT */
+[data-testid="stChatInput"] textarea {
+    background-color: #ffffff !important;
+    color: #171b28 !important;
+}
+
+/* FILE UPLOADER */
+[data-testid="stFileUploader"] {
+    background-color: #1b2030 !important;
+    border: 1px solid #39435b !important;
+    border-radius: 12px !important;
+}
+
+[data-testid="stFileUploader"] * {
+    color: #ffffff !important;
+}
+
+/* CAPTIONS */
+[data-testid="stCaptionContainer"] {
+    color: #b7c0d5 !important;
+}
+
+/* EXPANDERS */
+[data-testid="stExpander"] {
+    background-color: #1b2030 !important;
+    border: 1px solid #39435b !important;
+    border-radius: 10px !important;
+}
+
+[data-testid="stExpander"] summary {
+    color: #ffffff !important;
+}
+
+/* DIVIDERS */
+hr {
+    border-color: #39435b !important;
+}
+
+/* ALERTS */
+.stAlert p {
+    color: #ffffff !important;
+}
+
+/* FOOTER */
+footer {
+    visibility: hidden;
+}
+
+/* REMOVE UNNECESSARY TOP SPACE */
+.block-container {
+    padding-top: 2rem !important;
+}
+
+</style>
+""", unsafe_allow_html=True)
+
+# =========================================================
+# END OF VISIBILITY FIX
+# =========================================================
+
+
 # Save database
 save_database()
