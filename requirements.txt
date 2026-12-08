@@ -1,0 +1,10 @@
+
+streamlit
+google-genai
+groq
+pypdf
+python-docx
+beautifulsoup4
+requests
+scikit-learn
+numpy
